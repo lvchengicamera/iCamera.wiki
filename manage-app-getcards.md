@@ -144,7 +144,7 @@
                     "feature": "",
                     "otherfeature": null
                 },
-"InsCodeDetail": {    // 卡券协议
+                "InsCodeDetail": {    // 卡券协议
                     "icode": "SYED1L13EZ",
                     "personcode": "201903121743508677",
                     "unitcode": "201802221349010524",
